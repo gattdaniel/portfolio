@@ -4,6 +4,7 @@ import {
   SiCloudinary,
   SiNetlify,
   SiTailwindcss,
+  SiJavascript,
 } from "react-icons/si";
 
 export default function Services() {
@@ -27,10 +28,22 @@ export default function Services() {
         "Intégration de bases de données en temps réel, authentification et stockage cloud avec Firebase.",
     },
     {
-      icon: <SiTailwindcss className="text-teal-400" />,
-      title: "UI/UX Design",
+      icon: <SiReact className="text-cyan-400" />,
+      title: "Front-End Development",
       description:
-        "Conception d'interfaces modernes, intuitives et responsive avec Tailwind CSS.",
+        "Création d'interfaces modernes, responsives et performantes avec React JS, Tailwind CSS et JavaScript moderne.",
+    },
+    {
+      icon: <SiJavascript className="text-yellow-400" />,
+      title: "JavaScript ES6+",
+      description:
+        "Développement d'applications dynamiques avec JavaScript moderne (ES6+), manipulation du DOM, consommation d'API REST et logique métier.",
+    },
+    {
+      icon: <SiFirebase className="text-yellow-500" />,
+      title: "Backend Firebase",
+      description:
+        "Développement de backends serverless avec Firebase Authentication, Firestore, Storage et gestion des rôles utilisateurs.",
     },
     {
       icon: <SiNetlify className="text-teal-500" />,
@@ -49,7 +62,7 @@ export default function Services() {
   return (
     <section className="w-full bg-black py-16 px-6 md:px-16">
       <p className="text-sm text-red-700 uppercase tracking-wide mb-2">
-        ▶ Mes Services
+         Mes Services
       </p>
 
       <h2 className="text-4xl font-extrabold text-white mb-12">

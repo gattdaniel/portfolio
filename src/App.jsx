@@ -7,7 +7,7 @@ export default function Portfolio() {
     <main className="bg-black min-h-screen text-gray-300 font-sans">
       <AboutMe />
       <Services />
-      <Education/>
+      <Education />
       <section
         id="projects"
         className="py-16 px-6 md:px-16 bg-black max-w-7xl mx-auto"
@@ -23,7 +23,7 @@ export default function Portfolio() {
           <ProjectCard
             title="💬 Link — Messagerie Web"
             description="Application de messagerie en temps réel pour étudiants ENSPD. Chat global, privé et par département avec avatars et statut en ligne."
-            codeLink="https://github.com/gattdaniel/link1"
+            codeLink="https://github.com/gattdaniel/lynk-web"
             liveLink="https://link-enspd.netlify.app"
             tags={["React JS", "Firebase", "Tailwind"]}
           />
@@ -33,6 +33,13 @@ export default function Portfolio() {
             codeLink="https://github.com/gattdaniel/Link-mobile"
             liveLink="https://expo.dev/accounts/gattdaniel/projects/Link/builds/673318f2-b325-4334-abe2-439321087b0a"
             tags={["React Native", "Expo", "Firebase"]}
+          />
+          <ProjectCard
+            title="📦 SPN Facturation"
+            description="Application web de gestion des bons de livraison pour la Société des Produits Nouveaux avec calcul automatique des totaux et impression."
+            codeLink="https://github.com/gattdaniel/spn-facturation"
+            liveLink="https://spn-facturation.netlify.app"
+            tags={["JavaScript", "Firebase", "HTML/CSS"]}
           />
           <ProjectCard
             title="💊 SmartPharma237"

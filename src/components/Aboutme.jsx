@@ -26,7 +26,6 @@ export default function AboutMe() {
       {/* HEADER */}
       <header className="w-full bg-black/90 backdrop-blur-md border-b border-zinc-800 sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6 md:px-16 py-4 flex items-center justify-between">
-
           <nav className="hidden md:flex items-center gap-8 text-gray-300">
             <a href="#home" className="hover:text-red-600 transition-colors">
               Accueil
@@ -43,8 +42,8 @@ export default function AboutMe() {
           </nav>
 
           <a
-            href="/TonCV.pdf"
-            download
+            href="/cv_tamdieng_guy_alain (2).pdf"
+            download="CV_Tamdieng_Guy_Alain.pdf"
             className="bg-red-700 hover:bg-red-600 transition-all duration-300 text-white rounded-xl py-2 px-5 font-semibold shadow-lg"
           >
             Télécharger CV
@@ -91,9 +90,9 @@ export default function AboutMe() {
             Je suis un développeur frontend passionné par la création
             d’interfaces web fluides, esthétiques et centrées sur l’utilisateur.
             Avec une licence en Génie Logiciel et plusieurs mois
-            d’expérimentation sur React js, react native, Firebase et Tailwind, j’ai appris à
-            transformer des idées en produits fonctionnels. J’aime apprendre,
-            collaborer et résoudre des problèmes concrets.
+            d’expérimentation sur React js, react native, Firebase et Tailwind,
+            j’ai appris à transformer des idées en produits fonctionnels. J’aime
+            apprendre, collaborer et résoudre des problèmes concrets.
           </p>
 
           <div
@@ -113,7 +112,7 @@ export default function AboutMe() {
             ))}
           </div>
 
-          <div  className="mt-12 text-center md:text-left">
+          <div className="mt-12 text-center md:text-left">
             <a
               href="/TonCV.pdf"
               download
