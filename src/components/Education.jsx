@@ -1,86 +1,118 @@
+const education = [
+  {
+    period: "2025 – 2027",
+    status: "En cours",
+    title: "Master 2 en Génie Logiciel",
+    school: "École Nationale Supérieure Polytechnique de Douala (ENSPD)",
+    description:
+      "Approfondissement des compétences en ingénierie logicielle, conception et développement de systèmes informatiques, architecture logicielle et gestion de projets.",
+    current: true,
+  },
+  {
+    period: "2022 – 2025",
+    status: "Diplôme obtenu",
+    title: "Licence en Génie Logiciel",
+    school: "Institut Universitaire de Technologie de Douala (IUT)",
+    description:
+      "Formation en algorithmique, programmation, bases de données, développement logiciel et méthodologies de conception d'applications.",
+    current: false,
+  },
+  {
+    period: "2025",
+    status: "Certification",
+    title: "Certification en React Native",
+    school: "BelieveMy",
+    description:
+      "Formation en développement d'applications mobiles multiplateformes avec React Native et Expo.",
+    link: "https://believemy.com/fr/certifications/117688814637877",
+    current: false,
+  },
+];
+
 export default function Education() {
-  const formation = [
-    {
-      titre: "Master 1 en Génie Logiciel",
-      ecole: "École Nationale Supérieure Polytechnique de Douala (ENSPD)",
-      annee: "2025 - Présent",
-      desc: "Formation avancée en ingénierie logicielle, conception de systèmes, développement d’applications et approfondissement des compétences techniques.",
-    },
-    {
-      titre: "Licence en Génie Logiciel",
-      ecole: "Institut Universitaire de Technologie de Douala (IUT)",
-      annee: "2022 - 2025",
-      desc: "Acquisition des bases solides en développement logiciel, algorithmique, bases de données, programmation et méthodologie de projet.",
-    },
-    {
-      titre: "Certification en React Native",
-      ecole: "Formation en ligne",
-      annee: "2025",
-      desc: "Certification axée sur le développement d’applications mobiles cross-platform avec React Native et Expo.",
-      link: "https://believemy.com/fr/certifications/117688814637877",
-    },
-  ];
-
   return (
-    <section id="education" className="w-full bg-black py-20 px-6 md:px-16">
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-4xl font-extrabold mb-12 text-white text-center md:text-left">
-          Cursus Académique
-        </h2>
+    <section id="education" className="bg-[#071638] px-6 md:px-16 py-20">
+      <div className="max-w-7xl mx-auto">
+        <div className="max-w-3xl mb-14">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-400 mb-3">
+            Formation
+          </p>
 
-        <div className="relative border-l-2 border-red-700 ml-3 md:ml-0">
-          {formation.map((item, index) => (
-            <div key={index} className="mb-10 ml-6 relative">
-              <span className="absolute flex items-center justify-center w-6 h-6 bg-red-700 rounded-full -left-3 ring-8 ring-black">
-                <svg
-                  className="w-3 h-3 text-white"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-5">
+            Mon parcours académique
+          </h2>
+
+          <p className="text-slate-400 leading-relaxed">
+            Une formation en Génie Logiciel qui me permet de développer des
+            compétences solides en conception, programmation et réalisation de
+            solutions informatiques.
+          </p>
+        </div>
+
+        <div className="relative max-w-4xl">
+          <div className="absolute left-[11px] top-3 bottom-3 w-px bg-blue-500/30" />
+
+          <div className="space-y-8">
+            {education.map((item) => (
+              <article key={item.title} className="relative pl-10">
+                <span
+                  className={`absolute left-0 top-7 w-6 h-6 rounded-full border-4 border-[#071638] ${
+                    item.current
+                      ? "bg-blue-400 shadow-lg shadow-blue-500/40"
+                      : "bg-blue-700"
+                  }`}
+                />
+
+                <div
+                  className={`bg-[#101F50] border rounded-2xl p-6 md:p-8 transition-colors ${
+                    item.current
+                      ? "border-blue-500/50"
+                      : "border-blue-900/60 hover:border-blue-500/40"
+                  }`}
                 >
-                  <path d="M10 20a10 10 0 100-20 10 10 0 000 20zm-1-7h2v2H9v-2zm0-8h2v6H9V5z" />
-                </svg>
-              </span>
+                  <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+                    <span className="text-sm font-semibold text-blue-300 bg-blue-500/10 border border-blue-400/20 rounded-full px-4 py-2">
+                      {item.period}
+                    </span>
 
-              <div className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 hover:border-red-900 transition-all duration-300">
-                <div className="flex flex-col md:flex-row md:items-center justify-between mb-2 gap-2">
-                  <h3 className="text-xl font-bold text-white">{item.titre}</h3>
-                  <span className="text-sm text-red-500 font-mono font-semibold bg-red-900/20 px-3 py-1 rounded-full w-fit">
-                    {item.annee}
-                  </span>
-                </div>
-
-                <p className="text-gray-400 font-medium mb-3 italic">
-                  {item.ecole}
-                </p>
-
-                <p className="text-gray-300 leading-relaxed">{item.desc}</p>
-
-                {item.link && (
-                  <a
-                    href={item.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 mt-4 bg-red-700 hover:bg-red-600 text-white px-4 py-2 rounded-lg font-semibold transition-all duration-300"
-                  >
-                    Voir la certification
-                    <svg
-                      className="w-4 h-4"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
+                    <span
+                      className={`text-xs font-semibold rounded-full px-3 py-2 ${
+                        item.current
+                          ? "text-green-300 bg-green-500/10 border border-green-400/20"
+                          : "text-slate-300 bg-slate-500/10 border border-slate-400/20"
+                      }`}
                     >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M13 7h6m0 0v6m0-6L10 16m-4 4h8a2 2 0 002-2v-8"
-                      />
-                    </svg>
-                  </a>
-                )}
-              </div>
-            </div>
-          ))}
+                      {item.status}
+                    </span>
+                  </div>
+
+                  <h3 className="text-xl md:text-2xl font-bold text-white mb-2">
+                    {item.title}
+                  </h3>
+
+                  <p className="text-blue-300 font-medium mb-4">
+                    {item.school}
+                  </p>
+
+                  <p className="text-slate-400 leading-relaxed">
+                    {item.description}
+                  </p>
+
+                  {item.link && (
+                    <a
+                      href={item.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 mt-6 text-blue-400 hover:text-blue-300 font-semibold text-sm transition-colors"
+                    >
+                      Consulter la certification
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
     </section>
